@@ -48,6 +48,7 @@ Olli Opeskelija on opiskelija JAMKissa. Hän on neljännen vuoden opiskelija ja 
 ![](https://i.imgur.com/vsZmk8Q.png)
 
 ## Asiakaspolku (Customer Journey)
+![](http://student.labranet.jamk.fi/~K8980/www/OhjSuunJaTest/Asiakaspolku.PNG)
 
 
 
