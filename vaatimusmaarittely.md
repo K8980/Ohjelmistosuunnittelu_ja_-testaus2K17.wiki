@@ -48,11 +48,11 @@ Olli Opeskelija on opiskelija JAMKissa. Hän on neljännen vuoden opiskelija ja 
 ![](https://i.imgur.com/vsZmk8Q.png)
 
 ## Asiakaspolku (Customer Journey)
-![](http://student.labranet.jamk.fi/~K8980/www/OhjSuunJaTest/Asiakaspolku.png)
+![](http://imgur.com/a/tGl2F)
 
 
 
-![](https://openclipart.org/image/800px/svg_to_png/17266/berteh-flow-diagram-symbols.png&disposition=attachment)
+
 
 
 ## Tuotteen yleisiä vaatimuksia ja rajoituksia (General Requirements and restrictions)
