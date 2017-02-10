@@ -80,11 +80,14 @@ Olli Opeskelija on opiskelija JAMKissa. Hän on neljännen vuoden opiskelija ja 
 
 | Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
 |:-:|:-:|:-:|:-:|
-| REQ001 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-| REQ002 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-| REQ003 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-| REQ004 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-| REQ005 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
+| REQ001 | sign in mahdollisuus | toiminnalliset vaatimukset | kaikki käyttäjät | 
+| REQ002 | login mahdollisuus | toiminnalliset vaatimukset | kaikki käyttäjät | 
+| REQ003 | käyttö ilman login | toiminnalliset vaatimukset | Kaikki käyttäjät | 
+| REQ004 | palautteen anto mahdollisuus | toiminnalliset vaatimukset | kaikki käyttäjät | 
+| REQ005 | jos palvelu crashaa, käyttäjälle aukeaa ilmoitus josta hän voi ilmoittaa crasista palveluntarjoajalle | toiminnalliset vaatimukset | kaikki käyttäjät |
+| REQ001 | Ruotsin kielinen arviointi mahdollisuus | toiminnalliset vaatimukset | ruotsinkieliset käyttäjät | 
+| REQ001 | Isommat click ruudut (vaikka saman kokoiset kuin punaiset alueet jotka tulevat kun valitaan vaihtoehto) | toiminnalliset vaatimukset | kaikki käyttäjät | 
+| REQ001 | print | toiminnalliset vaatimukset | kaikki käyttäjät | 
 
 
 ## Palveluun liittyvät ei-toiminnalliset vaatimukset (Non Functional Requirements)
@@ -106,7 +109,7 @@ Olli Opeskelija on opiskelija JAMKissa. Hän on neljännen vuoden opiskelija ja 
 
 | Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
 |:-:|:-:|:-:|:-:|
-| REQ00x | Laskee ka oikein | Luotettavuus | Palvelutarjoaja  | 
+| REQ00x | Laskee ka 2desimaalin tarkkuudella | Luotettavuus | Palvelutarjoaja  | 
 | REQ00x | Antaa todenmukaisen palautteen | Luotettavuus | Palvelutarjoaja  | 
 | REQ00x | Jos palvelu kaatuu, tiedot ei katoa | Luotettavuus | Palvelutarjoaja | 
 
