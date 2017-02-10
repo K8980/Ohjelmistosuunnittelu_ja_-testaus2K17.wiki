@@ -96,9 +96,9 @@ Olli Opeskelija on opiskelija JAMKissa. Hän on neljännen vuoden opiskelija ja 
 
 | Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
 |:-:|:-:|:-:|:-:|
-| REQ00x | Vaatimus? | Suorituskyky | Kuka vastaa | 
-| REQ00x | Vaatimus? | Suorituskyky | Kuka vastaa | 
-| REQ00x | Vaatimus? | Suorituskyky | Kuka vastaa | 
+| REQ00x | Ei lagaa | Suorituskyky | Host | 
+| REQ00x | Tulostaa arvioinnin 5 sekunnissa | Suorituskyky | Host | 
+| REQ00x | Ei crashaa | Suorituskyky | Host | 
 
 ### Luotettavuus?
 
