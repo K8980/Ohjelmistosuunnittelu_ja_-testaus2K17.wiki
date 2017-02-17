@@ -142,9 +142,9 @@ Olli Opeskelija on opiskelija JAMKissa. Hän on neljännen vuoden opiskelija ja 
 
 
 
-![](http://imgur.com/Xwtx3Ke)
-![](http://imgur.com/a/Vkyb0)
-![](http://imgur.com/a/octYd)
+![](http://i.imgur.com/Xwtx3Ke.png)
+![](http://i.imgur.com/W4M7Luh.png)
+![](http://i.imgur.com/aX6bvhM.png)
 ![](http://i.imgur.com/sswUtDz.png)
 
 
