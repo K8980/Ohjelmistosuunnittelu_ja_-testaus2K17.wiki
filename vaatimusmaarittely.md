@@ -156,12 +156,6 @@ https://ninjamock.com/s/17FWJ
 
 
 
-# Tunnistetut riskit ja testikohteet
-
-  * Riski -> Testaustarve
-  * Vaatimus -> Testaustarve
-
-
 
 ### Dokumentit, standardit ja lähteet
 
