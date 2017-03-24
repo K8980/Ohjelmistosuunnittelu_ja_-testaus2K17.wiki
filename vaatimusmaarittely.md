@@ -31,8 +31,20 @@ Asiakas haluaa mahdollisimman automatisoidun järjestelmän, jossa ensimmäinen 
 Olli Opeskelija on opiskelija JAMKissa. Hän on neljännen vuoden opiskelija ja opinnäytetyö on valmistumassa. Hän on HackerMan. Ollilla ei ole harmainta hajua miten hänen opinnäytetyö tullaan arvioimaan ja arviointoi pdf tiedostoa on vaikea hänen ymmärtää. Onneksi karon helpolla arviointi ohjelmalla hän pystyi arvioimaan oman työnsä ja huomasi puutteita omassa työssään, joita ryhtyi tämän jälkeen kunnostamaan. Nyt Olli on tyytyväinen opinnäytetyöhönsä ja valmiina saamaan virallisen arvioinnin työstään kyseisellä arviointi ohjelmalla, johon ei kulu paljoa aikaa. :) 
 
 ## Sidosryhmät (Stakeholders) ja profiilikuvaukset (Profile descriptions)
+### Palvelunkehittäjä (Karo)
+Hän on palvelun luoja, joka ottaa palautetta vastaan ja tekee ohjelmaa oikeaan suuntaan.
 
+### Tilaajat (asiakkaat/oppilaat)
+Tilaajat ovat opiskelijoita ja opettajia jotka käyttävät Karon luomaa palvelua. Opettaja arvioi ohjelmalla opinnäytetyöt ja oppilaat saavat palautetta. Oppilaat tekevät itsearviointia ohjelmalla. 
 
+### Ohjaajat 
+Ohjaajat auttavat Karoa palvelun luonnissa, antavat palautetta ja ohjaavat häntä eteenpäin.
+
+### Vertainen
+Vertainen arvio karon ohjelman ja antaa hänelle tästä arvosanan.
+
+### Koulutusvastaava
+Koulutusvastaava hyväksyy opinnäytetyön aiheen ja on oleellinen, mutta pieni osa palvelun luomis prosessia.
 
 ## Sidosryhmäkuva (Stakeholder map)
 
