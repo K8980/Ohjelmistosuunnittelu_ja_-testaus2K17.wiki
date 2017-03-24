@@ -148,11 +148,11 @@ https://ninjamock.com/s/17FWJ
 
 | Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
 |:-:|:-:|:-:|:-:|
-| REQ00x | Vaatimus? | Testattavuus | Kuka vastaa | 
-| REQ00x | Vaatimus? | Testattavuus | Kuka vastaa | 
-| REQ00x | Vaatimus? | Testattavuus | Kuka vastaa | 
-| REQ00x | Vaatimus? | Testattavuus | Kuka vastaa | 
-| REQ00x | Vaatimus? | Testattavuus | Kuka vastaa | 
+| REQ00x | Pystyykö vaihtoehtoja clickaamaan | Testattavuus | Testaaja | 
+| REQ00x | Aukeaako palvelu aina | Testattavuus | Testaaja | 
+| REQ00x | Kaatuuko palvelu jos paljon käyttäjiä | Testattavuus | Testaaja | 
+| REQ00x | Laskeeko palvelu keskiarvon annetuista vaihtoehdoista oikein | Testattavuus | Testaaja | 
+| REQ00x | Yleiskatsaus | Testattavuus | Testaaja | 
 
 
 
