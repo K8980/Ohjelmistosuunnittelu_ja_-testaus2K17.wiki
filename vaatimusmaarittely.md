@@ -57,7 +57,7 @@ Koulutusvastaava hyväksyy opinnäytetyön aiheen ja on oleellinen, mutta pieni 
 
 ## Käyttötapauksia
 ![](http://imgur.com/a/ECHLE)
-![](http://imgur.com/a/Map4i)
+![](http://imgur.com/2F3DHDE)
 ## Palveluun liittyvät toiminnalliset vaatimukset (Functional Requirements)
 
 
