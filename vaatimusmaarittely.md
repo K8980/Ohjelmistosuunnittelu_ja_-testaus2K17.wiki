@@ -55,7 +55,9 @@ Koulutusvastaava hyväksyy opinnäytetyön aiheen ja on oleellinen, mutta pieni 
 ## Asiakaspolku (Customer Journey)
 ![](http://i.imgur.com/LFQ8tOD.png)
 
-
+## Käyttötapauksia
+![](http://imgur.com/a/ECHLE)
+![](http://imgur.com/a/Map4i)
 ## Palveluun liittyvät toiminnalliset vaatimukset (Functional Requirements)
 
 
