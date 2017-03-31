@@ -15,6 +15,7 @@
 * [Julkaisun suunnitelma]()
 * [Palvelun/ohjelmiston arkkitehtuuri]()
 * [Testaus ja laadunvarmistus]()
+* [Touchpoint](#touchpoint)
 * [Lähteet]()
 
 ## Johdatus
