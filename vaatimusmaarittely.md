@@ -144,9 +144,9 @@ https://ninjamock.com/s/17FWJ
 
 | Ominaisuus | Prioriteetti | Muuta |
 | :-: | :-: | :-: |
-| [Arvosanan anto] | Antaa oikean arvosanan likiarvona | Arvosanan anto toimii kuten pitääkin |
-| [Valittavat vaihtoehdot] | Palvelun käyttäjä voi valita eniten vastaavan vaihtoehdon (0-5) | Vahtoehdoista lasketaan keskiarvo riippuen antaako minkä arvosanan (0-5) |
-| [Helppokäyttöisyys] | Palvelua pitää olla helppo käyttää | Palvelu on helppokäyttöinen |
+| * [Ominaisuus 1 (kielen valinta)](Ominaisuus1) |
+| * [Ominaisuus 2 (arviointi)](Ominaisuus2) |
+| * [Ominaisuus 3 (ääneen luku)](Ominaisuus3) |
 
 
 
