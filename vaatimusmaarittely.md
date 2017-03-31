@@ -57,12 +57,12 @@ Olli Opeskelija on opiskelija JAMKissa. Hän on neljännen vuoden opiskelija ja 
 ![](http://i.imgur.com/9mdsrjS.png)
 
 ## Käyttötapauksia
-![](http://i.imgur.com/S9dAFUM.png)
+
 
 * [Käyttötapaus1](Kt1)
 
 
-![](http://i.imgur.com/2F3DHDE.png)
+
 
 * [Käyttötapaus2](Kt2)
 
