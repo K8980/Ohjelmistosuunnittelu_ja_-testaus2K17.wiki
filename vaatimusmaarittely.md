@@ -39,7 +39,7 @@ Olli Opeskelija on opiskelija JAMKissa. Hän on neljännen vuoden opiskelija ja 
 * [Palvelukehittäjä](Palvelukehittäjä)
 * [Tilaajat](Tilaajat)
 * [Ohjaajat](Ohjaajat)
-* [Vertainen](Vertainen)
+* [Tilaajat](Oppilas2)
 * [Koulutusvastaava](Koulutusvastaava)
 
 
