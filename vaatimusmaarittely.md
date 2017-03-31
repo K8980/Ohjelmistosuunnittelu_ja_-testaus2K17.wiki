@@ -156,13 +156,11 @@ https://ninjamock.com/s/17FWJ
 
 ### Testattavuus
 
-| Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
-|:-:|:-:|:-:|:-:|
-| REQ00x | Pystyykö vaihtoehtoja clickaamaan | Testattavuus | Testaaja | 
-| REQ00x | Aukeaako palvelu aina | Testattavuus | Testaaja | 
-| REQ00x | Kaatuuko palvelu jos paljon käyttäjiä | Testattavuus | Testaaja | 
-| REQ00x | Laskeeko palvelu keskiarvon annetuista vaihtoehdoista oikein | Testattavuus | Testaaja | 
-| REQ00x | Yleiskatsaus | Testattavuus | Testaaja | 
+[Testi 1 (kielen valinta)](Testi1)
+[Testi 2 (arvioinnin keskeyttäminen)](Testi2)
+[Testi 3 (ääneen luku)](Testi3)
+[Testi 4 (arviointi tunnistautumatta)](Testi4)
+[Testi 5 (salasanan palautus)](Testi5)
 
 
 
