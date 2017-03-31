@@ -143,9 +143,9 @@ https://ninjamock.com/s/17FWJ
 
 | Ominaisuus | Prioriteetti | Muuta |
 | :-: | :-: | :-: |
-| * [Ominaisuus 1 (kielen valinta)](Ominaisuus1) |
-| * [Ominaisuus 2 (arviointi)](Ominaisuus2) |
-| * [Ominaisuus 3 (ääneen luku)](Ominaisuus3) |
+| * [Ominaisuus 1 (kielen valinta)](Ominaisuus1) | | [Testi 1 (kielen valinta)](Testi1) |
+| * [Ominaisuus 2 (arviointi)](Ominaisuus2) | | [Testi 4 (arviointi tunnistautumatta)](Testi4) |
+| * [Ominaisuus 3 (ääneen luku)](Ominaisuus3) | | [Testi 3 (ääneen luku)](Testi3) |
 
 
 
