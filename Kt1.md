@@ -1,3 +1,5 @@
+![](http://i.imgur.com/S9dAFUM.png)
+
 Ohjaajalle tulee järjestelmästä ilmoitus, että hänelle on annettu ohjattava oppilas ja että jossain vaiheessa tulee ilmootusta tarkastettavasta raportista.
 
 Opiskelija tekee opinäytetyö raporttia kotona koulussa missä nyt tekeekään.
