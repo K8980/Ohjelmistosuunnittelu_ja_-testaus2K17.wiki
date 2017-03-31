@@ -1,1 +1,1 @@
-Hän on palvelun luoja, joka ottaa palautetta vastaan ja tekee ohjelmaa oikeaan suuntaan.
+Hän on palvelun luoja, Karo, joka ottaa palautetta vastaan ja tekee ohjelmaa oikeaan suuntaan.
