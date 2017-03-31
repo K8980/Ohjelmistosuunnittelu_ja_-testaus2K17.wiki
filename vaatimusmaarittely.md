@@ -59,27 +59,13 @@ Olli Opeskelija on opiskelija JAMKissa. Hän on neljännen vuoden opiskelija ja 
 ## Käyttötapauksia
 ![](http://i.imgur.com/S9dAFUM.png)
 
-Ohjaajalle tulee järjestelmästä ilmoitus, että hänelle on annettu ohjattava oppilas ja että jossain vaiheessa tulee ilmootusta tarkastettavasta raportista.
+* [Käyttötapaus1](Kt1)
 
-Opiskelija tekee opinäytetyö raporttia kotona koulussa missä nyt tekeekään.
-
-Johonkin tiettyyn pisteeseen asti päästyään, opiskelija lähettää työn järjestelmään ja kuittaa sen omalta osaltaan "valmiiksi" ohjaajan tarkastusta varten.
-
-Ohjaaja saa ilmoituksen jörjestelmästä, että uusi tarkastettava työ on nyt saatavilla.
-
-Ohjaaja lataa raportin koneelleen ja tarkastaa sen, jonka jälkeen ohjaaja palaa järjestelmään ja täyttää lomakkeen jossa kertoo mitä lisää mitä parantaa ja mikä on ns. Pielessä. Ja kuittaa työn tarkastetuksi mutta ei valmiiksi.
-
-Työ palaa takaisin opiskelijalle ja rumba alkaa alusta, kunnes opettaja kuittaa päättötyön valmiiksi, jossa vaiheessa päättötyö menee arviointiin.
 
 ![](http://i.imgur.com/2F3DHDE.png)
 
-Ohjaaja 2 saa ilmoituksen järjestelmästä, että uusi raportti (versio 0.99) on luettavissa järjestelmässä ja odottaa arviointia / kuittausta. Ohjaaja 2 lukee ja kuittaa raportin jos hyväksytty, tai pompauttaa vielä kerran oppilaalle ehdotuksineen ja korjauspyyntöineen josta tulee sitten versio 1.0.
+* [Käyttötapaus2](Kt2)
 
-Kaikki arviointi prosessissa mukana olevat ihmiset, saavat tiedon järjestelmästä, että uusi raportti on tullut arvioitavaksi ja odottaa kuittausta. ilmoituksen mukana tulee linkki raporttiin.
-
-Järjestelmä voisi lähettää arviointi lomake linkin vaikka päivän myöhemmin raportin latauksen jälkeen, jonne jokainen voi käydä syöttämässä arvionsa raportista.
-
-kaikkien arvosana syötteiden jälkeen, arvosana menee eteenpäin järjestelmän ulkopuolelle jossa sitten palaveerataan arvosana jne...
 
 ## Palveluun liittyvät toiminnalliset vaatimukset (Functional Requirements)
 
