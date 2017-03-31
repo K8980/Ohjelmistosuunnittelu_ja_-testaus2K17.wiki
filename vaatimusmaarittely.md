@@ -61,6 +61,9 @@ Koulutusvastaava hyväksyy opinnäytetyön aiheen ja on oleellinen, mutta pieni 
 ## Asiakaspolku (Customer Journey)
 ![](http://i.imgur.com/LFQ8tOD.png)
 
+## Touchpoint
+![](http://i.imgur.com/9mdsrjS.png)
+
 ## Käyttötapauksia
 ![](http://i.imgur.com/S9dAFUM.png)
 
