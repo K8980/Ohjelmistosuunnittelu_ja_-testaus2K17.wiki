@@ -26,3 +26,6 @@ Käyttäjälle näkyy highlightilla, mikä kieli on käytössä
 Jokainen kieli on valikossa omalla kielellä kirjoitettuna
 
 Käännetty kieli täytyy olla virallisen kääntäjän kääntämä (ei google translator)
+
+### Testi
+[Testi 1 (kielen valinta)](Testi1)
