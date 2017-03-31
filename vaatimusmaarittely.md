@@ -3,20 +3,18 @@
 
 ## Sisällysluettelo
 
-* [Asiakastarina]()
-* [Sidosryhmät ja profiilikuvaukset]()
-* [Sidosryhmäkuva]()
-* [Asiakaspolku]()
-* [Yleinen käyttötapaus]()
-* [Yleiset toiminnalliset vaatimukset]()
-* [Yleiset ei-toiminnalliset vaatimukset]()
-* [Palvelu MockUp]()
-* [Tärkeimmät ominaisuudet]()
-* [Julkaisun suunnitelma]()
-* [Palvelun/ohjelmiston arkkitehtuuri]()
-* [Testaus ja laadunvarmistus]()
+* [Asiakastarina](#asiakastarina)
+* [Sidosryhmät ja profiilikuvaukset](#sidosryhm%C3%A4t-stakeholders-ja-profiilikuvaukset-profile-descriptions)
+* [Sidosryhmäkuva](#sidosryhm%C3%A4kuva-stakeholder-map)
+* [Asiakaspolku](#asiakaspolku-customer-journey)
+* [Yleinen käyttötapaus](#k%C3%A4ytt%C3%B6tapauksia)
+* [Yleiset toiminnalliset vaatimukset](#palveluun-liittyv%C3%A4t-toiminnalliset-vaatimukset-functional-requirements)
+* [Yleiset ei-toiminnalliset vaatimukset](#palveluun-liittyv%C3%A4t-ei-toiminnalliset-vaatimukset-non-functional-requirements)
+* [Palvelu MockUp](#palvelu-mockup-prototyyppi)
+* [Tärkeimmät ominaisuudet](t%C3%A4rkeimm%C3%A4t-tunnistetut-ominaisuudet-features)
+* [Testaus ja laadunvarmistus](#testauksen-vaatimukset-testing-requirements)
 * [Touchpoint](#touchpoint)
-* [Lähteet]()
+
 
 ## Johdatus
 Tilaaja (Karo) on heittänyt ilmoille tilauksen, jossa hän pyyttää, että hänelle suunniteltaisiin järjestelmä päättötyön arviointi prosessiin. Karolla on tällä hetkellä itsetehty sivu (karua katseltavaa), joka ajaa osaa tästä prosessista (itse arviointi).
