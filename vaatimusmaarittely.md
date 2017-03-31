@@ -28,7 +28,7 @@ Asiakas haluaa mahdollisimman automatisoidun järjestelmän, jossa ensimmäinen 
 
 Työn tilaajana toimi Karo Saharinen Lehtori, Senior Lecturer IT, Institute of Information Technology Teknologia, School of Technology
 
-##Vaatimusmäärittelyn toimittaja
+## Vaatimusmäärittelyn toimittaja
 
 Toimittajana toimi Roope Melasniemi, Opiskelija, JAMK, ohjelmointi
 
