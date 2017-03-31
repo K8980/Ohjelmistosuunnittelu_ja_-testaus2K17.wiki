@@ -23,3 +23,5 @@ Käyttäjän täytyy syöttää validi arviointikoodi
 Lopullisen arvioinnin päätyminen KV:lle on käyttäjän omalla vastuulla
 
 Arviointia pitää pystyä jatkamaan samalla koodilla aikaisemmasta kohdasta
+### Testi
+[Testi 4 (arviointi tunnistautumatta)](Testi4)
