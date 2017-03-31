@@ -15,7 +15,7 @@ Työntilaaja toimii yhtenä arvioijana ja on hyvin mahdollista, ettei työntilaa
 Mr. Smith on halunnut opiskelijan tekemään hänelle työn X ja työllistää opiskelijan tämän kautta, mutta ei osaa sanaakaan muita kieliä kuin englantia
 ### Käyttönäkymä
 
-###Vaatimukset
+### Vaatimukset
 
 Käyttäjälle näkyy highlightilla, mikä kieli on käytössä
 Jokainen kieli on valikossa omalla kielellä kirjoitettuna
