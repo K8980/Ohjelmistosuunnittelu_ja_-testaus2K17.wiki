@@ -12,7 +12,7 @@ Testataan, että kielivalikossa toimii ainakin suomi, ruotsi ja englanti.
 
 ### Lähde testille
 
-Ominaisuus 1 (kielenvalinta) pohjalta perustuva testi/tarkistus.
+[Ominaisuus 1 (kielen valinta)](Ominaisuus1) pohjalta perustuva testi/tarkistus.
 
 ### Alkutilanne (Pre-state):
 
