@@ -1,8 +1,10 @@
 ## Kielen valinta
 
 Vastuuhenkilö: Melasniemi Roope
+
 Status: Ehdotus
-Kuvaus
+
+### Kuvaus
 
 Sivustolle on mahdollista valita kieli mahdollisimman monesta eri vaihtoehdosta.
 
@@ -20,5 +22,7 @@ Mr. Smith on halunnut opiskelijan tekemään hänelle työn X ja työllistää o
 ### Vaatimukset
 
 Käyttäjälle näkyy highlightilla, mikä kieli on käytössä
+
 Jokainen kieli on valikossa omalla kielellä kirjoitettuna
+
 Käännetty kieli täytyy olla virallisen kääntäjän kääntämä (ei google translator)
