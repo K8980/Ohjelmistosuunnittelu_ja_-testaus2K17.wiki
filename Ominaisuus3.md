@@ -24,3 +24,5 @@ Mikko on sokea suuryrityksen johtaja. Hän haluaa välttämättä suorittaa opin
 Palvelun täytyy tunnistaa erillaisia komentoja (esim. mennä kohdassa takaisin päin/eteen päin yms.)
 
 Palvelu tunnistaa myös puhetta
+### Testi
+[Testi 3 (ääneen luku)](Testi3)
